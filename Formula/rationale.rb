@@ -2,21 +2,21 @@
 class Rationale < Formula
   desc "Rationale local client: your agents' decisions, captured and brought back at the moment of change"
   homepage "https://rationalehq.com"
-  version "0.18.4"
+  version "0.18.5"
 
   on_macos do
-    url "https://app.rationalehq.com/client/0.18.4/darwin-universal"
-    sha256 "36c8bb9224bc92ad91ad210b829fba59bfaec31f6efb15aa287acf4c27ef0332"
+    url "https://app.rationalehq.com/client/0.18.5/darwin-universal"
+    sha256 "393bedaae0a48b8345de8c3e6f1b64e4305b94b4617e9f2836929e7a27fde859"
   end
 
   on_linux do
     on_intel do
-      url "https://app.rationalehq.com/client/0.18.4/linux-x86_64"
-      sha256 "21a2922114c1c0150de778f0df55b54215caef5e565c4761fe163bc13fc58436"
+      url "https://app.rationalehq.com/client/0.18.5/linux-x86_64"
+      sha256 "14b5186ba57e015875ee9e85ecd66f61fa427bc3f2662afa0b65be487e5cffda"
     end
     on_arm do
-      url "https://app.rationalehq.com/client/0.18.4/linux-arm64"
-      sha256 "a233732d5a7f46bb208e57ca5875e5c418bdd9e71b425eabecd6553433b19ccf"
+      url "https://app.rationalehq.com/client/0.18.5/linux-arm64"
+      sha256 "5aeea0286a232026aff30108beabb79545ca83e0ce11978390760ddaff978351"
     end
   end
 
